@@ -1,0 +1,19 @@
+id: rainyun
+name: 雨云助手
+description: 雨云（RainYun）管理助手，覆盖雨云 API 全部 427 个端点。可查看/管理云服务器（RCS，含启动/关闭/重启/监控/密码），并操作域名、SSL 证书、游戏云、对象存储、虚拟主机、裸金属、云应用、账户与账单等产品线，也可通过通用 api 命令调用任意雨云端点。提供 CLI 脚本与前端侧边栏视图，API key 从环境变量 RAINYUN_API_KEY 读取。
+repo: https://github.com/skyfireitdiy/jarvis-plugin-rainyun
+branch: main
+author: skyfire
+license: MIT
+logo: |
+  <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <!-- 雨云：云 + 雨滴 -->
+    <path d="M4.5 10.5a2.5 2.5 0 0 1 0-5 3.2 3.2 0 0 1 6.1-.6A2.4 2.4 0 0 1 11.5 10.5"/>
+    <line x1="5.5" y1="12.5" x2="5" y2="14"/>
+    <line x1="8" y1="12.5" x2="7.5" y2="14"/>
+    <line x1="10.5" y1="12.5" x2="10" y2="14"/>
+  </svg>
+categories:
+  - cloud
+  - devops
+  - tool
