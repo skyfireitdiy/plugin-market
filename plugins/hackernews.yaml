@@ -1,0 +1,19 @@
+id: hackernews
+name: Hacker News 助手
+description: >-
+  浏览 Hacker News（news.ycombinator.com）文章。Agent 工具支持按分类列出文章、
+  查看详情与评论树、关键词搜索、抓取原文正文；配套前端侧边栏提供分类浏览、
+  搜索、评论查看，以及一键「今日/本周/本月」AI 总结（自动创建 Agent 提炼关键信息）。
+repo: https://github.com/skyfireitdiy/jarvis-plugin-hackernews
+branch: main
+author: skyfire
+license: MIT
+logo: |
+  <svg viewBox="0 0 32 32" width="32" height="32" xmlns="http://www.w3.org/2000/svg">
+    <rect x="1" y="1" width="30" height="30" rx="4" fill="#ff6600"/>
+    <path d="M9 8 L16 17 L16 24 M23 8 L16 17" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+categories:
+  - tool
+  - news
+  - search
