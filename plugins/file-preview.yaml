@@ -1,0 +1,22 @@
+id: file-preview
+name: 文件预览
+description: >-
+  基础办公软件格式预览——把 docx/xlsx/pptx/odt/ods/odp/rtf/csv/tsv 解析为 Markdown
+  交给宿主预览弹窗渲染；PDF 走原样预览通道（浏览器内置 PDF 阅读器），支持浮动/停靠两种形态。
+repo: https://github.com/skyfireitdiy/jarvis-plugin-file-preview
+branch: main
+author: skyfire
+license: MIT
+logo: |
+  <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#79b8ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <!-- 文档图标 -->
+    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+    <path d="M14 2v6h6"/>
+    <path d="M8 13h8"/>
+    <path d="M8 17h8"/>
+    <path d="M8 9h3"/>
+  </svg>
+categories:
+  - tool
+  - productivity
+  - preview
